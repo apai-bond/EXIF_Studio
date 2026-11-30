@@ -1,4 +1,4 @@
-const CACHE='exif-studio-v021-1:'+new URL('./',self.location.href).pathname;
+const CACHE='exif-studio-v1-1:'+new URL('./',self.location.href).pathname;
 // Old cache namespace retained only to clean up V0.2 during upgrade.
 const LEGACY_PREFIX='jaman-exif-draft-';
 const ROOT=new URL('./',self.location.href).href;
