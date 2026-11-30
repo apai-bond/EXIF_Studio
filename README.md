@@ -1,4 +1,4 @@
-# Jaman EXIF Studio - V0.2 first working draft
+# EXIF Studio - V0.2 first working draft
 
 A personal, browser-based image metadata editor. This builds on the V0.1 interface and introduces an experimental local EXIF engine, image output and the iOS share workflow. No account, server, build tool, external library, API key or image upload is needed. This project is independent of Innei/exif-tools; its interface and feature ideas were used as a reference, not its source code.
 
@@ -14,7 +14,7 @@ Open the separately supplied `Jaman_EXIF_Studio_V0.2_Standalone.html` in a curre
 
    ```powershell
    git add .
-   git commit -m "Jaman EXIF Studio V0.2 first draft"
+   git commit -m "EXIF Studio V0.2 first draft"
    git push origin main
    ```
 
